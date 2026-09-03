@@ -1,3 +1,5 @@
+[[STAND HS2025]]
+
 ## Vorlage Technisches Konzept für Webapplikationen
 
 Dies sind mögliche Inhalte für das technische Konzept / die technische Dokumentation. Möglicherweise kann noch nicht alles bis zur Abgabe des Konzepts genau spezifiziert werden. Dann sollen Annahmen getroffen werden, die in der Dokumentation angepasst werden dürfen. Iteratives Arbeiten ist erlaubt.

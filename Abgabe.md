@@ -1,3 +1,5 @@
+[[STAND HS2025]]
+
 # Abgabemodalitäten
 
 ## Abgabetermin
@@ -7,7 +9,6 @@ Sonntag, 21. Dezember 2025, 23.59 Uhr
 ## Abgaben
 
 - Production URL
-
   - Muss bis am 31. Januar 2026 erreichbar sein.
   - ⚠️ Supabase schläft nach 7 Tagen Inaktivität ein.
 

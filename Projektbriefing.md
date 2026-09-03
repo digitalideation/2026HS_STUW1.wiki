@@ -1,3 +1,5 @@
+[[STAND HS2025]]
+
 # Projektbriefing
 
 ## 🎯 Ziel des Projekts
