@@ -29,11 +29,11 @@ _noch leer_
 
 #### Mittwoch – 16.9.2025
 
-[Folien Kickoff (Slides)](https://docs.google.com/presentation/d/1oYnAoOO5SxghmF9BWXxmtLN--OQ9It4EOSNU7M06eCg/edit?usp=sharing) [[STAND HS2025]]
+[Folien Kickoff (Slides)](https://docs.google.com/presentation/d/1oSCJVB4GRXp863-qUsBVdqHd1y3zuFDJPMZTop0O2Pw/edit?slide=id.p#slide=id.p)
 
-[Folien Kickoff Informatik (Slides)](https://docs.google.com/presentation/d/18nT_X2Qpre40QN8-vYksG3RbbEPYhupvw0Zfscij-QQ/edit?usp=sharing) [[STAND HS2025]]
+[Folien Kickoff Informatik (Slides)](https://docs.google.com/presentation/d/11l8cfIkDtW_rTTd4sTmrE9rBI6_r3lKynFotVbM_Xds/edit?slide=id.p#slide=id.p)
 
-[Vorstellung Nick (Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275) [[STAND HS2025]]
+[Vorstellung Nick (Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)
 
 #### Donnerstag – 17.9.2025
 
