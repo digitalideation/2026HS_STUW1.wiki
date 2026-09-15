@@ -1,4 +1,3 @@
-Projektbriefing
 # Hot Summer !
 
 
