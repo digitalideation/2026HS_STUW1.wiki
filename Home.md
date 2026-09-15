@@ -27,7 +27,7 @@ _noch leer_
 <details>
 <summary><strong>📅 SW 1</strong></summary>
 
-#### Mittwoch – 16.9.2025
+#### Mittwoch – 16.9.2026
 
 [Folien Kickoff (Slides)](https://docs.google.com/presentation/d/1oSCJVB4GRXp863-qUsBVdqHd1y3zuFDJPMZTop0O2Pw/edit?slide=id.p#slide=id.p)
 
@@ -35,7 +35,7 @@ _noch leer_
 
 [Vorstellung Nick (Board)](https://miro.com/app/board/uXjVJRkUeEI=/?share_link_id=750790375275)
 
-#### Donnerstag – 17.9.2025
+#### Donnerstag – 17.9.2026
 
 </details>
 
@@ -43,9 +43,9 @@ _noch leer_
 <details>
 <summary><strong>📅 SW 2</strong></summary>
 
-#### Mittwoch – 23.9.2025
+#### Mittwoch – 23.9.2026
 
-#### Donnerstag – 24.9.2025
+#### Donnerstag – 24.9.2026
 
 </details>
 </br>
