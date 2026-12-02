@@ -1,8 +1,6 @@
-[[STAND HS2025]]
+# Anforderungen Abschlusspräsentation
 
-# Anforderungen Zwischenpräsentationen
-
-Betrifft die Zwischenpräsentationenen vom 12.11.2025
+Betrifft die Abschlusspräsentation vom 11.12.2025
 
 ## Inhaltliche Anforderungen
 
@@ -27,7 +25,7 @@ Informatik
 
 ## Formelle Anforderungen
 
-- Zeitrahmen: 15 Minuten Präsentation, 10 Minuten Diskussion & Feedback, 5 Minuten Pause
+- Zeitrahmen: 30 Minuten Präsentation, 15 Minuten Diskussion & Feedback, 5 Minuten Pause
 
 ## Bewertungskriterien
 
