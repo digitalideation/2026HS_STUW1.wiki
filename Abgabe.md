@@ -1,10 +1,8 @@
-[[STAND HS2025]]
-
 # Abgabemodalitäten
 
 ## Abgabetermin
 
-Sonntag, 21. Dezember 2025, 23.59 Uhr
+Sonntag, 23. Dezember 2025, 23.59 Uhr
 
 ## Abgaben
 
@@ -13,9 +11,10 @@ Sonntag, 21. Dezember 2025, 23.59 Uhr
   - ⚠️ Supabase schläft nach 7 Tagen Inaktivität ein.
 
 - GitHub
-  - Code
-  - Dokumentation in `readme.md`
+  - Code 
+  - Dokumentation in `readme.md` 
   - Statische Seite in Subfolder `static`
+
 
 ### Dokumentation
 
@@ -41,6 +40,6 @@ Der Weg ist mindestens so wichtig, wie das Produkt selbst.
 - Kurzbeschrieb der Arbeit (150-200 Zeichen inkl. Leerzeichen)
 - Deklaration von geistigem Eigentum
 
-- 2 bis max. 5 Screenshots
+- mind. 2 bis max. 5 Screenshots
   - Hoch- und Querformat
   - Copyright (falls vorhanden)
