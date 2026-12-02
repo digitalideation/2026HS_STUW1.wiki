@@ -42,3 +42,5 @@ Der Weg ist mindestens so wichtig, wie das Produkt selbst.
 - mind. 2 bis max. 5 Screenshots
   - Hoch- und Querformat
   - Copyright (falls vorhanden)
+
+- Kommentierter Screencast vom Endprodukt, max. 2 Minuten, FullHD (Hoch- oder Querformat)
