@@ -15,7 +15,6 @@ Sonntag, 23. Dezember 2025, 23.59 Uhr
   - Dokumentation in `readme.md` 
   - Statische Seite in Subfolder `static`
 
-
 ### Dokumentation
 
 Die Dokumentation soll den Konzeptions- und Designprozess nachvollziehbar aufzeigen, die daraus gewonnenen Erkenntnisse schildern und das Resultat (Styleguide und Views) in Form von Bildern visualisieren.
