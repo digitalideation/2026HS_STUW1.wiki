@@ -2,7 +2,7 @@
 
 ## Abgabetermin
 
-Sonntag, 23. Dezember 2025, 23.59 Uhr
+Sonntag, 23. Dezember 2026, 23.59 Uhr
 
 ## Abgaben
 
